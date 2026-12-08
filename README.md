@@ -2,6 +2,12 @@
 
 Collection of publicly available IPTV (Internet Protocol television) channels from all over the world.
 
+**My Costa Rica playlist (my-cr)** — [open link](https://oskrgg.github.io/iptv/streams/my-cr.m3u)
+
+```
+https://oskrgg.github.io/iptv/streams/my-cr.m3u
+```
+
 ## Table of contents
 
 - 🚀 [How to use?](#how-to-use)
