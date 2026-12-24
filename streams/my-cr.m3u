@@ -4,21 +4,21 @@ https://vid.canal1cr.com:3424/multi_live/play_720.m3u8
 #EXTINF:-1 tvg-id="Canal2.cr@SD",Canal 2 (720p)
 https://ddycmnicl95kp.cloudfront.net/live/8z1ixxkvuft1/master.m3u8
 #EXTINF:-1 tvg-id="Canal4.cr@SD",Canal 4 (720p)
-https://ddycmnicl95kp.cloudfront.net/live/1a04m9qnerwa/master.m3u8
-#EXTINF:-1 tvg-id="Canal4.cr@SD",Canal 4 (720p)
 http://45.186.106.207:8000/play/a09t/index.m3u8
+#EXTINF:-1 tvg-id="Canal4.cr@SD",Canal 4 (720p)
+https://ddycmnicl95kp.cloudfront.net/live/1a04m9qnerwa/master.m3u8
 #EXTINF:-1 tvg-id="Canal6.cr@SD",Canal 6 (720p)
 https://ddycmnicl95kp.cloudfront.net/live/w0wu3g4t42xb/master.m3u8
 #EXTINF:-1 tvg-id="Canal8.cr@SD",Canal 8 (720p)
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1 tvg-id="Canal11.cr@SD",Canal 11 (720p)
-https://ddycmnicl95kp.cloudfront.net/live/ez84cni2g3hk/master.m3u8
-#EXTINF:-1 tvg-id="Canal11.cr@SD",Canal 11 (720p)
 http://45.5.117.188:8000/play/a02w/index.m3u8
+#EXTINF:-1 tvg-id="Canal11.cr@SD",Canal 11 (720p)
+https://ddycmnicl95kp.cloudfront.net/live/ez84cni2g3hk/master.m3u8
 #EXTINF:-1 tvg-id="TVN14.cr@SD",Canal 14 San Carlos (720p)
 http://tvn.obix.tv:1935/TVN/CH14.stream_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="FUTV.cr@SD",FUTV (1080p)
-http://45.228.234.9:8000/play/a06o/index.m3u8
+http://186.33.57.100:8000/play/a179/index.m3u8
 #EXTINF:-1 tvg-id="IQChannel.cr@SD",IQ Channel (720p)
 https://rtmp.info/iqtv/envivo/playlist.m3u8
 #EXTINF:-1 tvg-id="LimonTV.cr@SD",Limón TV (1080p)
@@ -31,8 +31,6 @@ https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/playlist.m3u8
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 tvg-id="SarapiquiTV.cr@SD",Sarapiqui TV (720p)
 http://tiquiciatv.com:1935/stv/web/playlist.m3u8
-#EXTINF:-1 tvg-id="SarapiquiTV.cr@SD",Sarapiqui TV (720p)
-https://lstv.duckdns.org:449/hls/stv.m3u8
 #EXTINF:-1 tvg-id="TeleUno.cr@SD",Tele Uno (720p)
 http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleUno.cr@SD",Tele Uno (720p)
